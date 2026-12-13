@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[ext_resource type="Script" path="res://scenes/test/f01_sewer/channel_grate.gd" id="model"]
+
+[sub_resource type="BoxMesh" id="back"]
+material = ExtResource("White")
+size = Vector3(2.2, 3.2, 0.08)
+
+[node name="ChannelGrate" type="MeshInstance3D"]
+script = ExtResource("model")
+
+[node name="BackWall" type="MeshInstance3D" parent="."]
+position = Vector3(0, -1.8, -1.54)
+mesh = SubResource("back")

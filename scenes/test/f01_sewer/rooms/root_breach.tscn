@@ -1,0 +1,97 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[sub_resource type="CylinderMesh" id="RootTrunkMesh"]
+material = ExtResource("White")
+top_radius = 0.76
+bottom_radius = 0.85
+height = 5.23092
+radial_segments = 7
+rings = 0
+
+[sub_resource type="CylinderMesh" id="RootCrossingMesh"]
+material = ExtResource("White")
+top_radius = 0.57
+bottom_radius = 0.77
+height = 4.85706
+radial_segments = 7
+rings = 0
+
+[sub_resource type="CylinderMesh" id="LeftForkMesh"]
+material = ExtResource("White")
+top_radius = 0.22
+bottom_radius = 0.5
+height = 3.69053
+radial_segments = 7
+rings = 0
+
+[sub_resource type="CylinderMesh" id="ExposedRootMesh"]
+material = ExtResource("White")
+top_radius = 0.39
+bottom_radius = 0.5
+height = 3.78157
+radial_segments = 7
+rings = 0
+
+[sub_resource type="CylinderMesh" id="BrokenMasonryRootMesh"]
+material = ExtResource("White")
+top_radius = 0.26
+bottom_radius = 0.4
+height = 3.34528
+radial_segments = 7
+rings = 0
+
+[node name="RootBreach" type="Node3D"]
+
+[node name="SplitBank" type="CSGPolygon3D" parent="."]
+position = Vector3(0, -1.8, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 1.8
+polygon = PackedVector2Array(-3, 0, 3, 0, 6, 3, 5.76, 4.2, 2.2, 4.65, -1.85, 3.95, -5.5, 4.5, -6, 3)
+use_collision = true
+material = ExtResource("White")
+
+[node name="FarBank" type="CSGPolygon3D" parent="."]
+position = Vector3(0, -1.8, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 1.8
+polygon = PackedVector2Array(-6, 10, -3.4, 10.7, 0.2, 10, 3, 10.65, 5.65, 10.15, 6, 11, 2.5, 15, -3.5, 14)
+use_collision = true
+material = ExtResource("White")
+
+[node name="RootTrunk" type="CSGMesh3D" parent="."]
+transform = Transform3D(0.94235, 0.33264, 0.03646, 0, 0.10897, -0.99405, -0.33463, 0.93674, 0.10269, -0.42, -0.645, 5.05)
+use_collision = true
+mesh = SubResource("RootTrunkMesh")
+
+[node name="RootCrossing" type="CSGMesh3D" parent="."]
+transform = Transform3D(0.97624, 0.21618, -0.01517, 0, -0.07, -0.99755, -0.21671, 0.97384, -0.06834, 0.975, -0.53, 9.635)
+use_collision = true
+mesh = SubResource("RootCrossingMesh")
+
+[node name="LeftFork" type="CSGMesh3D" parent="."]
+transform = Transform3D(0.46916, -0.86708, 0.1675, 0, -0.18967, -0.98185, 0.88312, 0.46064, -0.08899, -1.15, -1.1, 8.25)
+use_collision = true
+mesh = SubResource("LeftForkMesh")
+
+[node name="ExposedRoot" type="CSGMesh3D" parent="."]
+transform = Transform3D(0.68647, -0.37815, 0.62109, 0, -0.85414, -0.52004, 0.72715, 0.35699, -0.58635, 5.015, 2.335, 9.825)
+use_collision = true
+mesh = SubResource("ExposedRootMesh")
+
+[node name="BrokenMasonryRoot" type="CSGMesh3D" parent="."]
+transform = Transform3D(0.24988, -0.92668, 0.28076, 0, -0.28996, -0.95704, 0.96828, 0.23914, -0.07245, 2.75, 0.235, 10.9)
+use_collision = true
+mesh = SubResource("BrokenMasonryRootMesh")
+
+[node name="FractureSlope" type="CSGPolygon3D" parent="."]
+position = Vector3(-4.575, 0, 4.27)
+rotation = Vector3(0, -1.5708, 0)
+depth = 1.55
+polygon = PackedVector2Array(0, 0, 4.78, -1.8, 4.78, -2.08, 0, -0.28)
+use_collision = true
+material = ExtResource("White")
+
+[node name="Cargo" type="Node3D" parent="."]
+metadata/floor_zones = Array[Rect2]([Rect2(-3.75, 1.95, 1.35, 1.85), Rect2(2.3, 1.8, 1.9, 2.0), Rect2(-3.65, 11.35, 3.15, 2.1)])

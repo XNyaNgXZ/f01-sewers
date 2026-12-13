@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sewer_furniture/two_door_cupboard.res" id="Mesh"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sewer_furniture/cupboard_left_door.res" id="cupboard_left_door"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sewer_furniture/cupboard_right_door.res" id="cupboard_right_door"]
+
+[sub_resource type="BoxShape3D" id="Box0"]
+size = Vector3(0.95, 0.15, 0.5)
+
+[sub_resource type="BoxShape3D" id="Box1"]
+size = Vector3(0.99, 0.088, 0.545)
+
+[sub_resource type="BoxShape3D" id="Box2"]
+size = Vector3(0.076, 1.362, 0.5)
+
+[sub_resource type="BoxShape3D" id="Box3"]
+size = Vector3(0.7979999999999999, 1.362, 0.05)
+
+[sub_resource type="BoxShape3D" id="Box4"]
+size = Vector3(0.7979999999999999, 0.036, 0.392)
+
+[sub_resource type="BoxShape3D" id="Box5"]
+size = Vector3(0.391, 1.35, 0.036)
+
+[node name="TwoDoorCupboard" type="StaticBody3D"]
+metadata/surface = "wood"
+
+[node name="Joinery" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh")
+material_override = ExtResource("White")
+instance_shader_parameters/cavity = Vector4(0.39999999999999997, 0.149, 1.5130000000000001, -0.201)
+instance_shader_parameters/opening_front = 0.25
+instance_shader_parameters/cover_front = 0.25
+
+[node name="Shape0" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.075, 0)
+shape = SubResource("Box0")
+
+[node name="Shape1" type="CollisionShape3D" parent="."]
+position = Vector3(0, 1.556, 0)
+shape = SubResource("Box1")
+
+[node name="Shape2" type="CollisionShape3D" parent="."]
+position = Vector3(-0.437, 0.8310000000000001, 0)
+shape = SubResource("Box2")
+
+[node name="Shape3" type="CollisionShape3D" parent="."]
+position = Vector3(0.437, 0.8310000000000001, 0)
+shape = SubResource("Box2")
+
+[node name="Shape4" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.8310000000000001, -0.225)
+shape = SubResource("Box3")
+
+[node name="Shape5" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.35, 0)
+shape = SubResource("Box4")
+
+[node name="Shape6" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.8, 0)
+shape = SubResource("Box4")
+
+[node name="Shape7" type="CollisionShape3D" parent="."]
+position = Vector3(0, 1.25, 0)
+shape = SubResource("Box4")
+
+[node name="LeftDoorBoard0" type="CollisionShape3D" parent="."]
+position = Vector3(-0.2005, 0.831, 0.238)
+shape = SubResource("Box5")
+
+[node name="RightDoorBoard0" type="CollisionShape3D" parent="."]
+position = Vector3(0.2005, 0.831, 0.238)
+shape = SubResource("Box5")
+
+[node name="LeftDoor" type="Node3D" parent="."]
+position = Vector3(-0.396, 0.8310000000000001, 0.256)
+
+[node name="Joinery" type="MeshInstance3D" parent="LeftDoor"]
+mesh = ExtResource("cupboard_left_door")
+material_override = ExtResource("White")
+
+[node name="RightDoor" type="Node3D" parent="."]
+position = Vector3(0.396, 0.8310000000000001, 0.256)
+
+[node name="Joinery" type="MeshInstance3D" parent="RightDoor"]
+mesh = ExtResource("cupboard_right_door")
+material_override = ExtResource("White")

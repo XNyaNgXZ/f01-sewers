@@ -1,0 +1,78 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sewer_furniture/slat_chair.res" id="Mesh"]
+
+[sub_resource type="BoxShape3D" id="Box0"]
+size = Vector3(0.46, 0.065, 0.445)
+
+[sub_resource type="BoxShape3D" id="Box1"]
+size = Vector3(0.066, 0.396, 0.075)
+
+[sub_resource type="BoxShape3D" id="Box2"]
+size = Vector3(0.066, 0.91, 0.075)
+
+[sub_resource type="BoxShape3D" id="Box3"]
+size = Vector3(0.045, 0.05, 0.3)
+
+[sub_resource type="BoxShape3D" id="Box4"]
+size = Vector3(0.095, 0.39, 0.047)
+
+[sub_resource type="BoxShape3D" id="Box5"]
+size = Vector3(0.425, 0.084, 0.085)
+
+[sub_resource type="BoxShape3D" id="Box6"]
+size = Vector3(0.38, 0.065, 0.065)
+
+[node name="SlatChair" type="StaticBody3D"]
+metadata/kick_speed_limit = 6.0
+metadata/surface = "wood"
+
+[node name="Joinery" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh")
+material_override = ExtResource("White")
+
+[node name="Shape0" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("Box0")
+
+[node name="Shape1" type="CollisionShape3D" parent="."]
+position = Vector3(-0.171, 0.198, 0.155)
+shape = SubResource("Box1")
+
+[node name="Shape2" type="CollisionShape3D" parent="."]
+position = Vector3(-0.171, 0.455, -0.16)
+shape = SubResource("Box2")
+
+[node name="Shape3" type="CollisionShape3D" parent="."]
+position = Vector3(-0.171, 0.18, 0)
+shape = SubResource("Box3")
+
+[node name="Shape4" type="CollisionShape3D" parent="."]
+position = Vector3(0.171, 0.198, 0.155)
+shape = SubResource("Box1")
+
+[node name="Shape5" type="CollisionShape3D" parent="."]
+position = Vector3(0.171, 0.455, -0.16)
+shape = SubResource("Box2")
+
+[node name="Shape6" type="CollisionShape3D" parent="."]
+position = Vector3(0.171, 0.18, 0)
+shape = SubResource("Box3")
+
+[node name="Shape7" type="CollisionShape3D" parent="."]
+position = Vector3(-0.072, 0.713, -0.161)
+shape = SubResource("Box4")
+
+[node name="Shape8" type="CollisionShape3D" parent="."]
+position = Vector3(0.072, 0.713, -0.161)
+shape = SubResource("Box4")
+
+[node name="Shape9" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.94, -0.161)
+shape = SubResource("Box5")
+
+[node name="Shape10" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.555, -0.161)
+shape = SubResource("Box6")

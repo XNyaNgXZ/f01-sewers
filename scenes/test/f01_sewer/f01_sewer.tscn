@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/test/f01_sewer/f01_sewer.gd" id="level"]
+[ext_resource type="Script" path="res://walker.gd" id="walker"]
+[ext_resource type="Shader" path="res://contours.gdshader" id="edges"]
+
+[sub_resource type="CapsuleShape3D" id="capsule"]
+radius = 0.35
+height = 1.75
+
+[sub_resource type="ShaderMaterial" id="ink"]
+render_priority = 127
+shader = ExtResource("edges")
+
+[sub_resource type="QuadMesh" id="screen"]
+material = SubResource("ink")
+size = Vector2(2, 2)
+
+[node name="F01Sewer" type="Node3D"]
+script = ExtResource("level")
+
+[node name="Player" type="CharacterBody3D" parent="."]
+floor_snap_length = 0.30
+floor_constant_speed = true
+script = ExtResource("walker")
+
+[node name="Capsule" type="CollisionShape3D" parent="Player"]
+position = Vector3(0, 0.875, 0)
+shape = SubResource("capsule")
+
+[node name="Camera" type="Camera3D" parent="Player"]
+position = Vector3(0, 1.60, 0)
+fov = 72.0
+far = 240.0
+current = true
+
+[node name="Contours" type="MeshInstance3D" parent="Player/Camera"]
+visible = false
+position = Vector3(0, 0, -1)
+cast_shadow = 0
+mesh = SubResource("screen")

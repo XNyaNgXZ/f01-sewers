@@ -1,0 +1,59 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sewer_furniture/trestle_table.res" id="Mesh"]
+
+[sub_resource type="BoxShape3D" id="Box0"]
+size = Vector3(2.4, 0.09, 0.94)
+
+[sub_resource type="BoxShape3D" id="Box1"]
+size = Vector3(0.17, 0.12, 0.68)
+
+[sub_resource type="BoxShape3D" id="Box2"]
+size = Vector3(0.15, 0.65, 0.26)
+
+[sub_resource type="BoxShape3D" id="Box3"]
+size = Vector3(0.17, 0.08, 0.7)
+
+[sub_resource type="BoxShape3D" id="Box4"]
+size = Vector3(2.04, 0.1, 0.08)
+
+[node name="TrestleTable" type="StaticBody3D"]
+metadata/surface = "wood"
+
+[node name="Joinery" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh")
+material_override = ExtResource("White")
+
+[node name="Shape0" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.795, 0)
+shape = SubResource("Box0")
+
+[node name="Shape1" type="CollisionShape3D" parent="."]
+position = Vector3(-0.9, 0.06, 0)
+shape = SubResource("Box1")
+
+[node name="Shape2" type="CollisionShape3D" parent="."]
+position = Vector3(-0.9, 0.435, 0)
+shape = SubResource("Box2")
+
+[node name="Shape3" type="CollisionShape3D" parent="."]
+position = Vector3(-0.9, 0.71, 0)
+shape = SubResource("Box3")
+
+[node name="Shape4" type="CollisionShape3D" parent="."]
+position = Vector3(0.9, 0.06, 0)
+shape = SubResource("Box1")
+
+[node name="Shape5" type="CollisionShape3D" parent="."]
+position = Vector3(0.9, 0.435, 0)
+shape = SubResource("Box2")
+
+[node name="Shape6" type="CollisionShape3D" parent="."]
+position = Vector3(0.9, 0.71, 0)
+shape = SubResource("Box3")
+
+[node name="Shape7" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.235, 0)
+shape = SubResource("Box4")

@@ -1,0 +1,100 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sewer_furniture/clerks_desk.res" id="Mesh"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sewer_furniture/desk_drawer.res" id="desk_drawer"]
+
+[sub_resource type="BoxShape3D" id="Box0"]
+size = Vector3(1.18, 0.08, 0.6)
+
+[sub_resource type="BoxShape3D" id="Box1"]
+size = Vector3(1.03, 0.18, 0.028)
+
+[sub_resource type="BoxShape3D" id="Box2"]
+size = Vector3(0.022, 0.18, 0.422)
+
+[sub_resource type="BoxShape3D" id="Box3"]
+size = Vector3(0.085, 0.55, 0.09)
+
+[sub_resource type="BoxShape3D" id="Box4"]
+size = Vector3(1.03, 0.17, 0.024)
+
+[sub_resource type="BoxShape3D" id="Box5"]
+size = Vector3(0.984, 0.024, 0.39699999999999996)
+
+[sub_resource type="BoxShape3D" id="Box6"]
+size = Vector3(0.024, 0.12400000000000003, 0.39699999999999996)
+
+[sub_resource type="BoxShape3D" id="Box7"]
+size = Vector3(0.9359999999999999, 0.12400000000000003, 0.024)
+
+[node name="ClerksDesk" type="StaticBody3D"]
+metadata/surface = "wood"
+
+[node name="Joinery" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh")
+material_override = ExtResource("White")
+
+[node name="Shape0" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.765, 0)
+shape = SubResource("Box0")
+
+[node name="Shape1" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.635, -0.227)
+shape = SubResource("Box1")
+
+[node name="Shape2" type="CollisionShape3D" parent="."]
+position = Vector3(-0.504, 0.635, -0.002)
+shape = SubResource("Box2")
+
+[node name="Shape3" type="CollisionShape3D" parent="."]
+position = Vector3(0.504, 0.635, -0.002)
+shape = SubResource("Box2")
+
+[node name="Shape4" type="CollisionShape3D" parent="."]
+position = Vector3(-0.46, 0.275, -0.2)
+shape = SubResource("Box3")
+
+[node name="Shape5" type="CollisionShape3D" parent="."]
+position = Vector3(-0.46, 0.275, 0.2)
+shape = SubResource("Box3")
+
+[node name="Shape6" type="CollisionShape3D" parent="."]
+position = Vector3(0.46, 0.275, -0.2)
+shape = SubResource("Box3")
+
+[node name="Shape7" type="CollisionShape3D" parent="."]
+position = Vector3(0.46, 0.275, 0.2)
+shape = SubResource("Box3")
+
+[node name="DrawerBoard0" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.636, 0.236)
+shape = SubResource("Box4")
+
+[node name="DrawerBoard1" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.563, 0.0255)
+shape = SubResource("Box5")
+
+[node name="DrawerBoard2" type="CollisionShape3D" parent="."]
+position = Vector3(-0.48, 0.637, 0.0255)
+shape = SubResource("Box6")
+
+[node name="DrawerBoard3" type="CollisionShape3D" parent="."]
+position = Vector3(0.48, 0.637, 0.0255)
+shape = SubResource("Box6")
+
+[node name="DrawerBoard4" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.637, -0.161)
+shape = SubResource("Box7")
+
+[node name="Drawer" type="Node3D" parent="."]
+position = Vector3(0, 0.636, 0.236)
+
+[node name="Joinery" type="MeshInstance3D" parent="Drawer"]
+mesh = ExtResource("desk_drawer")
+material_override = ExtResource("White")
+instance_shader_parameters/cavity = Vector4(0.469, -0.06200000000000001, 0.085, -0.38599999999999995)
+instance_shader_parameters/opening_front = -0.011
+instance_shader_parameters/cover_front = 0.064

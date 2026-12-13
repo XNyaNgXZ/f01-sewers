@@ -1,0 +1,49 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sewer_furniture/work_chair.res" id="Mesh"]
+
+[sub_resource type="BoxShape3D" id="Box0"]
+size = Vector3(0.46, 0.065, 0.445)
+
+[sub_resource type="BoxShape3D" id="Box1"]
+size = Vector3(0.066, 0.396, 0.075)
+
+[sub_resource type="BoxShape3D" id="Box2"]
+size = Vector3(0.066, 0.74, 0.075)
+
+[sub_resource type="BoxShape3D" id="Box3"]
+size = Vector3(0.41, 0.13, 0.06)
+
+[node name="WorkChair" type="StaticBody3D"]
+metadata/kick_speed_limit = 6.0
+metadata/surface = "wood"
+
+[node name="Joinery" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh")
+material_override = ExtResource("White")
+
+[node name="Shape0" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.425, 0)
+shape = SubResource("Box0")
+
+[node name="Shape1" type="CollisionShape3D" parent="."]
+position = Vector3(-0.171, 0.198, 0.155)
+shape = SubResource("Box1")
+
+[node name="Shape2" type="CollisionShape3D" parent="."]
+position = Vector3(-0.171, 0.37, -0.16)
+shape = SubResource("Box2")
+
+[node name="Shape3" type="CollisionShape3D" parent="."]
+position = Vector3(0.171, 0.198, 0.155)
+shape = SubResource("Box1")
+
+[node name="Shape4" type="CollisionShape3D" parent="."]
+position = Vector3(0.171, 0.37, -0.16)
+shape = SubResource("Box2")
+
+[node name="Shape5" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.731, -0.165)
+shape = SubResource("Box3")

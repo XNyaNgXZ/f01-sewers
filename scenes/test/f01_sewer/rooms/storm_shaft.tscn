@@ -1,0 +1,243 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[ext_resource type="Script" path="res://scripts/level/fixed_grate.gd" id="grate"]
+
+[node name="StormShaft" type="Node3D"]
+
+[node name="CeilingMount" type="Marker3D" parent="."]
+position = Vector3(3.05, 10.56, 4.8)
+
+[node name="WallWalk1" type="CSGPolygon3D" parent="."]
+position = Vector3(3.172, 0, 3.8)
+rotation = Vector3(0, -1.5708, 0)
+depth = 1.24
+polygon = PackedVector2Array(0, 0, 2, 0.54, 2, 0.26, 0, -0.28)
+use_collision = true
+material = ExtResource("White")
+
+[node name="Landing2" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 0.26, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.28
+polygon = PackedVector2Array(3.172, 5.8, 4.412, 5.8, 3.82028, 7.22853, 2.94347, 6.35172)
+use_collision = true
+material = ExtResource("White")
+
+[node name="WallWalk2" type="CSGPolygon3D" parent="."]
+position = Vector3(2.94347, 0.54, 6.35172)
+rotation = Vector3(0, -2.35619, 0)
+depth = 1.24
+polygon = PackedVector2Array(0, 0, 1.96824, 0.54, 1.96824, 0.26, 0, -0.28)
+use_collision = true
+material = ExtResource("White")
+
+[node name="Landing3" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 0.8, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.28
+polygon = PackedVector2Array(1.55172, 7.74347, 2.42853, 8.62028, 1, 9.212, 1, 7.972)
+use_collision = true
+material = ExtResource("White")
+
+[node name="WallWalk3" type="CSGPolygon3D" parent="."]
+position = Vector3(1, 1.08, 7.972)
+rotation = Vector3(0, -3.14159, 0)
+depth = 1.24
+polygon = PackedVector2Array(0, 0, 2, 0.54, 2, 0.26, 0, -0.28)
+use_collision = true
+material = ExtResource("White")
+
+[node name="Landing4" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 1.34, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.28
+polygon = PackedVector2Array(-1, 7.972, -1, 9.212, -2.42853, 8.62028, -1.55172, 7.74347)
+use_collision = true
+material = ExtResource("White")
+
+[node name="WallWalk4" type="CSGPolygon3D" parent="."]
+position = Vector3(-1.55172, 1.62, 7.74347)
+rotation = Vector3(0, 2.35619, 0)
+depth = 1.24
+polygon = PackedVector2Array(0, 0, 1.96824, 0.54, 1.96824, 0.26, 0, -0.28)
+use_collision = true
+material = ExtResource("White")
+
+[node name="Landing5" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 1.88, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.28
+polygon = PackedVector2Array(-2.94347, 6.35172, -3.82028, 7.22853, -4.412, 5.8, -3.172, 5.8)
+use_collision = true
+material = ExtResource("White")
+
+[node name="WallWalk5" type="CSGPolygon3D" parent="."]
+position = Vector3(-3.172, 2.16, 5.8)
+rotation = Vector3(0, 1.5708, 0)
+depth = 1.24
+polygon = PackedVector2Array(0, 0, 2, 0.54, 2, 0.26, 0, -0.28)
+use_collision = true
+material = ExtResource("White")
+
+[node name="Landing6" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 2.42, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.28
+polygon = PackedVector2Array(-3.172, 3.8, -4.412, 3.8, -3.82028, 2.37147, -2.94347, 3.24828)
+use_collision = true
+material = ExtResource("White")
+
+[node name="WallWalk6" type="CSGPolygon3D" parent="."]
+position = Vector3(-2.94347, 2.7, 3.24828)
+rotation = Vector3(0, 0.7854, 0)
+depth = 1.24
+polygon = PackedVector2Array(0, 0, 1.96824, 0.54, 1.96824, 0.26, 0, -0.28)
+use_collision = true
+material = ExtResource("White")
+
+[node name="Landing7" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 2.96, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.28
+polygon = PackedVector2Array(-1.55172, 1.85653, -2.42853, 0.97972, -1.43858, -0.01023, -0.56177, 0.86658)
+use_collision = true
+material = ExtResource("White")
+
+[node name="ShaftLip1" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 10.56, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.44
+polygon = PackedVector2Array(-2, 0, 2, 0, 0.85, 2.76, -0.85, 2.76)
+use_collision = true
+material = ExtResource("White")
+
+[node name="MasonryBand1" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 6.38, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.27
+polygon = PackedVector2Array(-2, 0, 2, 0, 1.91, 0.216, -1.91, 0.216)
+use_collision = true
+material = ExtResource("White")
+
+[node name="ShaftLip2" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 10.56, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.44
+polygon = PackedVector2Array(2, 0, 4.8, 2.8, 2.04, 3.95, 0.85, 2.76)
+use_collision = true
+material = ExtResource("White")
+
+[node name="MasonryBand2" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 6.38, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.27
+polygon = PackedVector2Array(2, 0, 4.8, 2.8, 4.584, 2.89, 1.91, 0.216)
+use_collision = true
+material = ExtResource("White")
+
+[node name="ShaftLip3" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 10.56, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.44
+polygon = PackedVector2Array(4.8, 2.8, 4.8, 6.8, 2.04, 5.65, 2.04, 3.95)
+use_collision = true
+material = ExtResource("White")
+
+[node name="MasonryBand3" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 6.38, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.27
+polygon = PackedVector2Array(4.8, 2.8, 4.8, 6.8, 4.584, 6.71, 4.584, 2.89)
+use_collision = true
+material = ExtResource("White")
+
+[node name="ShaftLip4" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 10.56, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.44
+polygon = PackedVector2Array(4.8, 6.8, 2, 9.6, 0.85, 6.84, 2.04, 5.65)
+use_collision = true
+material = ExtResource("White")
+
+[node name="MasonryBand4" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 6.38, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.27
+polygon = PackedVector2Array(4.8, 6.8, 2, 9.6, 1.91, 9.384, 4.584, 6.71)
+use_collision = true
+material = ExtResource("White")
+
+[node name="ShaftLip5" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 10.56, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.44
+polygon = PackedVector2Array(2, 9.6, -2, 9.6, -0.85, 6.84, 0.85, 6.84)
+use_collision = true
+material = ExtResource("White")
+
+[node name="MasonryBand5" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 6.38, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.27
+polygon = PackedVector2Array(2, 9.6, -2, 9.6, -1.91, 9.384, 1.91, 9.384)
+use_collision = true
+material = ExtResource("White")
+
+[node name="ShaftLip6" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 10.56, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.44
+polygon = PackedVector2Array(-2, 9.6, -4.8, 6.8, -2.04, 5.65, -0.85, 6.84)
+use_collision = true
+material = ExtResource("White")
+
+[node name="MasonryBand6" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 6.38, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.27
+polygon = PackedVector2Array(-2, 9.6, -4.8, 6.8, -4.584, 6.71, -1.91, 9.384)
+use_collision = true
+material = ExtResource("White")
+
+[node name="ShaftLip7" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 10.56, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.44
+polygon = PackedVector2Array(-4.8, 6.8, -4.8, 2.8, -2.04, 3.95, -2.04, 5.65)
+use_collision = true
+material = ExtResource("White")
+
+[node name="MasonryBand7" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 6.38, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.27
+polygon = PackedVector2Array(-4.8, 6.8, -4.8, 2.8, -4.584, 2.89, -4.584, 6.71)
+use_collision = true
+material = ExtResource("White")
+
+[node name="ShaftLip8" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 10.56, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.44
+polygon = PackedVector2Array(-4.8, 2.8, -2, 0, -0.85, 2.76, -2.04, 3.95)
+use_collision = true
+material = ExtResource("White")
+
+[node name="MasonryBand8" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 6.38, 0)
+rotation = Vector3(1.5708, 0, 0)
+depth = 0.27
+polygon = PackedVector2Array(-4.8, 2.8, -2, 0, -1.91, 0.216, -4.584, 2.89)
+use_collision = true
+material = ExtResource("White")
+
+[node name="StreetGrate" type="StaticBody3D" parent="."]
+position = Vector3(0, 10.86, 4.8)
+rotation = Vector3(-1.5707963, 0, 0)
+script = ExtResource("grate")
+outline = PackedVector2Array(-0.88, -2.13, 0.88, -2.13, 2.15, -0.88, 2.15, 0.88, 0.88, 2.13, -0.88, 2.13, -2.15, 0.88, -2.15, -0.88)
+
+[node name="Cargo" type="Node3D" parent="."]
+metadata/floor_zones = Array[Rect2]([Rect2(-2.6, 3.1, 2.1, 3.8), Rect2(-0.5, 5.2, 2.7, 2.3)])

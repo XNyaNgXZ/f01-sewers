@@ -1,0 +1,10 @@
+.godot/
+*.tmp
+*.log
+export_credentials.cfg
+/builds/
+/exports/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

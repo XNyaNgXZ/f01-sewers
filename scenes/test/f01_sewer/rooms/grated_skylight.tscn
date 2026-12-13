@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[ext_resource type="Script" path="res://scripts/level/fixed_grate.gd" id="grate"]
+
+[sub_resource type="TorusMesh" id="OuterRing"]
+material = ExtResource("White")
+inner_radius = 1.16
+outer_radius = 1.28
+rings = 16
+ring_segments = 6
+
+[node name="ChannelSkylight" type="StaticBody3D"]
+script = ExtResource("grate")
+plane = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0.13, 0)
+cell = Vector2(0.46, 0.50)
+outline = PackedVector2Array(1.21000, 0.00000, 1.11789, 0.46305, 0.85560, 0.85560, 0.46305, 1.11789, 0.00000, 1.21000, -0.46305, 1.11789, -0.85560, 0.85560, -1.11789, 0.46305, -1.21000, 0.00000, -1.11789, -0.46305, -0.85560, -0.85560, -0.46305, -1.11789, -0.00000, -1.21000, 0.46305, -1.11789, 0.85560, -0.85560, 1.11789, -0.46305)
+
+[node name="OuterRing" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.13, 0)
+mesh = SubResource("OuterRing")

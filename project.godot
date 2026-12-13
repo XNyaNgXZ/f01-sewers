@@ -1,0 +1,22 @@
+config_version=5
+
+[application]
+config/name="WhiteMoon F01 Sewers"
+run/main_scene="res://scenes/test/f01_sewer/f01_sewer.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.91, 0.91, 0.91, 1)
+
+[display]
+window/size/viewport_width=1152
+window/size/viewport_height=648
+
+[physics]
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.89, 0.89, 0.89, 1)
+
+[threading]
+worker_pool/max_threads=4

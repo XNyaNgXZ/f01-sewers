@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://white.tres" id="White"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sewer_furniture/tallow_light.res" id="Model"]
+
+[sub_resource type="CylinderShape3D" id="CandleShape"]
+radius = 0.13
+height = 0.22
+
+[sub_resource type="CylinderMesh" id="BaseCapMesh"]
+material = ExtResource("White")
+top_radius = 0.028
+bottom_radius = 0.028
+height = 0.006
+radial_segments = 8
+
+[node name="TallowLight" type="StaticBody3D"]
+metadata/surface = "ceramic"
+
+[node name="CandleBody" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Model")
+material_override = ExtResource("White")
+
+[node name="BaseCap" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.028, 0)
+mesh = SubResource("BaseCapMesh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.11, 0)
+shape = SubResource("CandleShape")
